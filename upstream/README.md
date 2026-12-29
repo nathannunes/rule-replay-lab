@@ -1,0 +1,1 @@
+The unmodified historical MMR_Rule2.cql is from the CDSS4PCP rules repository, commit 71c7ecb23c268acdf039e2a15dbe897fe238f13e, file MMR/cql/MMR_Rule2.cql. See LICENSE for MPL 2.0. It is provided for traceability and is not executed by this demo.
